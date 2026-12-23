@@ -1,0 +1,24 @@
+{
+  "name": "フミの分数ゆうびん【無料体験版】",
+  "short_name": "フミの分数ゆうびん",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#9adcf5",
+  "background_color": "#9adcf5",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
